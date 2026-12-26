@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Felix Hongo 👋
 
-<!--
-**Felixmanu254/Felixmanu254** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer building useful web applications, AI-powered tools, and community-focused digital products.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [AI Prompt Engineering Handbook](https://github.com/Felixmanu254/AI-promt-Engineer-) — an interactive guide with prompt-improvement tools and a directory of AI resources. [Live demo](https://ai-promt-engineer.vercel.app)
+- [Relief Organization Directory](https://github.com/Felixmanu254/Relief-Foundation-Kenya-) — a directory connecting people with relief organizations and foundations. [Live demo](https://relief-foundation-kenya.vercel.app)
+- [GitHub Profile Viewer](https://github.com/Felixmanu254/Github-profile-viewer-) — search GitHub usernames and explore public profile information. [Live demo](https://github-profile-viewer-tau-seven.vercel.app)
+
+## Tools I work with
+
+TypeScript · JavaScript · React · Vite
+
+[Browse all my repositories](https://github.com/Felixmanu254?tab=repositories)
